@@ -1,21 +1,21 @@
 {
   "name": "BebChatly",
   "short_name": "BebChatly",
-  "start_url": "https://gt.tc",
-  "id": "https://gt.tc",
-  "scope": "https://gt.tc",
+  "start_url": "https:// bebchatly.gt.tc/index.php",
+  "id": "https:// bebchatly.gt.tc/index.php",
+  "scope": "https:// bebchatly.gt.tc/",
   "display": "standalone",
   "background_color": "#072913",
   "theme_color": "#072913",
   "icons": [
     {
-      "src": "https://github.io",
+      "src": "https:// burh03.github.io/bebchatly-pwa/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://github.io",
+      "src": "https:// burh03.github.io/bebchatly-pwa/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
